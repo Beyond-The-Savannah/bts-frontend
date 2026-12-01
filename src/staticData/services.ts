@@ -308,23 +308,23 @@ export const servicesList = [
   {
     id: 11,
     
-    title: "Black November Career Upgrade Bundle",
-    titleSlug: "black-november-career-upgrade-bundle",
+    title: "December Career Upgrade Bundle",
+    titleSlug: "december-career-upgrade-bundle",
     subheading:
-    "ATS Compliant CV plus Cover Letter + LinkedIn Optimization + Remote Work Masterclass",
-    img: "black-november-career-upgrade-bundle",
-    openGraphImg: "black-november-career-upgrade-bundle",
+    "ATS Compliant CV plus Cover Letter + LinkedIn Optimization + Introductory Video",
+    img: "december-career-upgrade-bundle-1",
+    openGraphImg: "december-career-upgrade-bundle-1",
     details:
-    "Fast track your remote job search with the Black November Career Upgrade Bundle. Get matched with the right strategy, tools, and positioning built to convert interviews into job offers.",
+    "Fast track your remote job search with the December Career Upgrade Bundle. Get matched with the right strategy, tools, and positioning built to convert interviews into job offers.",
     benefits: [
       "ATS Compliant CV - Revamps your documents to bypass applicant tracking filters and catch hiring managers' eyes ",
       "LinkedIn Optimization - A 15 minute power session to boost your profile visibility, grow your network, and attract recruiters",
-      "Remote Work Masterclass - A 2 hour expert session on landing remote jobs, mastering in-demand skills, and avoiding scams",
+      "Introductory Video - Pointers on how to make a polished video to introduce yourself professionally, making you memorable to potential employers.",
     ],
     servicePolicy:
     "Please note: By proceeding with payment for this service and booking a subsequent session, you agree that the session fee is non-refundable if you do not attend your booked time slot. We do not offer rescheduling for no-shows.",
     valueProposal:
-    "Capitalize on the end of year hiring rush. Beyond the Savannah's Black November Career Upgrade Bundle equips you with a standout personal brand designed to give you a competitive edge.",
+    "Capitalize on the end of year hiring rush. Beyond the Savannah's December Career Upgrade Bundle equips you with a standout personal brand designed to give you a competitive edge.",
     price: 20000,
     priceKE: 20000,
     priceUSD: 200,
@@ -428,7 +428,7 @@ export const servicesCalendlyLinks = [
   },
   {
     id: 12,
-    serviceName: "Black November Career Upgrade Bundle",
+    serviceName: "December Career Upgrade Bundle",
     amount: 2000000,
     link: "",
   }

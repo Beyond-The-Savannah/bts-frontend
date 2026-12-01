@@ -86,8 +86,8 @@ export const NonSimpleNavigationMenuItems = [
       //   link: "/service/remote-job-essentials-bundle",
       // },
       {
-        title: "Black November Career Upgrade Bundle",
-        link: "/service/black-november-career-upgrade-bundle",
+        title: "December Career Upgrade Bundle",
+        link: "/service/december-career-upgrade-bundle",
       },
     ],
   },
