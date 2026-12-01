@@ -349,7 +349,7 @@ export default function ResumeAnalyseBtn2({ loggedUser, userResumeUrl, singleJob
               <ul className="list-disc pl-5">
                 {r.education?.map((ed, i) => (
                   <li key={i}>
-                    {ed?.degree} | {ed?.institution} ({ed?.dates})
+                    {ed?.degree} | {ed?.institution} {ed?.dates}
                   </li>
                 ))}
               </ul>
