@@ -19,12 +19,14 @@ import {
   FacebookShareButton,
   LinkedinIcon,
   LinkedinShareButton,
+  NativeShareButton,
+  NativeShareIcon,
   TelegramIcon,
   TelegramShareButton,
-  TwitterShareButton,
   WhatsappIcon,
   WhatsappShareButton,
   XIcon,
+  XShareButton,
 } from "react-share";
 import clsx from "clsx";
 import { useEffect, useState } from "react";
@@ -263,39 +265,55 @@ export default function ViewJob({
               </p>
               {filteredRemoteJob && (
                 <div className="flex flex-wrap gap-4 items-center">
-                  <TwitterShareButton
-                    title={`Job Role : ${filteredRemoteJob.jobName}`}
-                    url={`beyond-savannah-board.vercel.app/view-job/${jobsId}`}
+                  
+                  <XShareButton
+                    text={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    aria-label="Share on X"
                   >
-                    <XIcon className="size-8 rounded-lg  hover:scale-110 transition duration-500" />
-                  </TwitterShareButton>
-                  <LinkedinShareButton
-                    title={`Job Role : ${filteredRemoteJob.jobName}`}
-                    url={`beyond-savannah-board.vercel.app/view-job/${jobsId}`}
+                    <XIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
+                  </XShareButton>
+                  <NativeShareButton
+                    text={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    aria-label="Share via Native Share">
+                      <NativeShareIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
+                  </NativeShareButton>
+                  {/* <LinkedinShareButton
+                    // text={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    aria-label="Share on LinkedIn"
                   >
                     <LinkedinIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
-                  </LinkedinShareButton>
+                  </LinkedinShareButton> */}
                   <FacebookShareButton
-                    title={`Job Role : ${filteredRemoteJob.jobName}`}
-                    url={`beyond-savannah-board.vercel.app/view-job/${jobsId}`}
+                    hashtag={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    aria-label="Share on Facebook"
                   >
                     <FacebookIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
                   </FacebookShareButton>
                   <WhatsappShareButton
-                    title={`Job Role : ${filteredRemoteJob.jobName}`}
-                    url={`beyond-savannah-board.vercel.app/view-job/${jobsId}`}
+                    message={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    mobileBehavior="web"
+                    aria-label="Share on WhatsApp"
                   >
                     <WhatsappIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
                   </WhatsappShareButton>
                   <TelegramShareButton
-                    title={`Job Role : ${filteredRemoteJob.jobName}`}
-                    url={`beyond-savannah-board.vercel.app/view-job/${jobsId}`}
+                    text={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    aria-label="Share on Telegram"
+                    mobileBehavior="web"
                   >
                     <TelegramIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
                   </TelegramShareButton>
                   <EmailShareButton
-                    title={`Job Role : ${filteredRemoteJob.jobName}`}
-                    url={`beyond-savannah-board.vercel.app/view-job/${jobsId}`}
+                    to={""}
+                    subject={`Job Role: ${filteredRemoteJob.jobName}`}
+                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    aria-label="Share via Email"
                   >
                     <EmailIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
                   </EmailShareButton>
