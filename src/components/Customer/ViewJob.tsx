@@ -275,7 +275,7 @@ export default function ViewJob({
                   </XShareButton>
                   <NativeShareButton
                     
-                    url={`beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
+                    url={`https://beyondthesavannah.com/Customer/find-jobs/${jobsId}`}
                     aria-label="Share via Native Share">
                       <NativeShareIcon className="size-8 rounded-lg hover:scale-110 transition duration-500" />
                   </NativeShareButton>
