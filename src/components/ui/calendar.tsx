@@ -19,11 +19,14 @@ function Calendar({
   buttonVariant = "ghost",
   formatters,
   components,
+  
+  endMonth,
   ...props
 }: React.ComponentProps<typeof DayPicker> & {
   buttonVariant?: React.ComponentProps<typeof Button>["variant"]
 }) {
   const defaultClassNames = getDefaultClassNames()
+  const currentYear = new Date().getFullYear()
 
   return (
     <DayPicker
@@ -35,6 +38,8 @@ function Calendar({
         className
       )}
       captionLayout={captionLayout}
+    
+      endMonth={endMonth?? new Date(currentYear+5,11)}
       formatters={{
         formatMonthDropdown: (date) =>
           date.toLocaleString("default", { month: "short" }),
