@@ -9,7 +9,7 @@ const openai = createOpenAI({ apiKey: process.env.OPEN_AI_KEY });
 
 // Use a stronger model than "nano" if you can afford it: strict verbatim-quote
 // compliance + resume rewriting is where small models slip.
-// const MODEL = process.env.RESUME_MODEL ?? "gpt-5.4-nano-2026-03-17";
+
 const MODEL = process.env.RESUME_MODEL ?? "gpt-5.4-mini-2026-03-17";
 
 type RequestBody = {
