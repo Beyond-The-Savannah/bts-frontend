@@ -126,8 +126,7 @@ EXAMPLE (required behavior for verification):
     
 
     const result =streamText({
-        // model:openai('gpt-4.1-mini-2025-04-14'),
-        model: openai("gpt-5.4-nano-2026-03-17"),
+        model: openai("gpt-6-luna"),
         // temperature:0,
         system:SavannahAnalysisTemplate,
          messages:[

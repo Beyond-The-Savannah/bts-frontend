@@ -178,7 +178,8 @@ export async function POST(request:Request){
         const resumeBuffer=Buffer.from(response.data)
 
         const result=streamText({
-            model:openai("gpt-5.4-nano-2026-03-17"),
+            // model:openai("gpt-5.4-nano-2026-03-17"),
+            model:openai("gpt-6-luna"),
             system:SavannahAnalysisTemplate,
             // system:`Analyse my resume for the provided job description ${question.role} and then generate a new resume that with the updated recommedations`,
             output:Output.object({
