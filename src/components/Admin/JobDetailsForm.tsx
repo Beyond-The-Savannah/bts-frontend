@@ -144,29 +144,41 @@ export default function JobDetailsForm({ jobDetails }: JobDetailsProps) {
           const response = await axiosInstance.put(
             `/api/Jobs/udateJobs?jobId=${jobDetails.jobsId}`,
             {
-              jobs: {
-                endDate: data.endDate,
-                jobName: data.jobName,
-                jobDescription: data.jobDescription,
-                companyId: data.companyId,
-                language: "",
-                jobUrl: data.jobUrl,
-                salary: data.salary,
-                jobCategoriesId: Number(data.jobCategoriesId),
-                jobSubCategoryId: Number(data.jobSubCategoryId),
-              },
-              createdBy: user?.fullName,
-              jobsAndSections: data.jobsAndSections.map(
-                (section, index: number) => ({
-                  id: index,
-                  sectionName: section.sectionName,
-                  sectionDescription: section.sectionDescription,
-                  jobTypesId: 1,
-                  createdBy: user?.fullName,
-                  modifiedBy: user?.fullName,
-                }),
-              ),
-            },
+              endDate: data.endDate,
+              jobName: data.jobName,
+              jobDescription: data.jobDescription,
+              companyId: Number(data.companyId),
+              language: "",
+              jobUrl: data.jobUrl,
+              salary: data.salary,
+              jobCategoriesId: Number(data.jobCategoriesId),
+              jobSubCategoryId: Number(data.jobSubCategoryId),
+            }
+
+            // {
+            //   jobs: {
+            //     endDate: data.endDate,
+            //     jobName: data.jobName,
+            //     jobDescription: data.jobDescription,
+            //     companyId: data.companyId,
+            //     language: "",
+            //     jobUrl: data.jobUrl,
+            //     salary: data.salary,
+            //     jobCategoriesId: Number(data.jobCategoriesId),
+            //     jobSubCategoryId: Number(data.jobSubCategoryId),
+            //   },
+            //   createdBy: user?.fullName,
+            //   jobsAndSections: data.jobsAndSections.map(
+            //     (section, index: number) => ({
+            //       id: index,
+            //       sectionName: section.sectionName,
+            //       sectionDescription: section.sectionDescription,
+            //       jobTypesId: 1,
+            //       createdBy: user?.fullName,
+            //       modifiedBy: user?.fullName,
+            //     }),
+            //   ),
+            // },
           );
           if (response.data.errorCode == 500) {
             toast.error(
