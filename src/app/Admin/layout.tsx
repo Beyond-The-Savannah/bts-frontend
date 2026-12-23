@@ -1,6 +1,7 @@
 import "../globals.css";
 
 import AppSidebar from "@/components/Admin/Adminsidebar";
+import ChrismasBanner from "@/components/holidayBanners/ChrismasBanner";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { ViewTransitions } from "next-view-transitions";
 
@@ -19,6 +20,7 @@ export default function AdminLayout({
           <AppSidebar />
           <main className="w-full">
             <SidebarTrigger />
+            <ChrismasBanner/>
             <section className="px-4 md:px-12">{children}</section>
           </main>
         </SidebarProvider>

@@ -1,5 +1,6 @@
 // import CustomerSideBar from "@/components/Customer/CustomerSideBar";
 import CustomerSideBar2 from "@/components/Customer/CustomerSideBar2";
+import ChrismasBanner from "@/components/holidayBanners/ChrismasBanner";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { ArrowLeft } from "lucide-react";
 import { ViewTransitions } from "next-view-transitions";
@@ -18,6 +19,7 @@ export default function Customerlayout({children,}: {children: React.ReactNode;}
                     <span>{<ArrowLeft className="size-4"/>}</span>  Activate sidebar
                 </p>
             </div>
+            <ChrismasBanner/>
             <section className="px-2 md:px-1">{children}</section>
           </main>
         </SidebarProvider>

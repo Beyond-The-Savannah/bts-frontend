@@ -7,6 +7,7 @@ import FooterSection from "@/components/FooterSection";
 import { getCldOgImageUrl } from "next-cloudinary";
 // import SavannahChatUI1 from "@/components/Customer/SavannahChatUI1";
 import SavannahChatUI2 from "@/components/Customer/SavannahChatUI2";
+import ChrismasBanner from "@/components/holidayBanners/ChrismasBanner";
 
 const geist = Geist({
   subsets: ["latin"],
@@ -45,9 +46,10 @@ export default function RootLayout({
   return (
     <>
       <NavigationSection />
+      <ChrismasBanner/>
       <div
         className={`${geist.variable} ${geistMono.variable} fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 flex flex-col items-end gap-2 pb-[env(safe-area-inset-bottom)] pr-[env(safe-area-inset-right)]`}
-      >
+        >
         <div className="bg-bts-GreenOne/95 backdrop-blur rounded-xl shadow-lg px-3 py-2 hover:scale-105 active:scale-95 transition ease-in touch-manipulation">
           {/* <SavannahChatUI1 /> */}
           <SavannahChatUI2 />
